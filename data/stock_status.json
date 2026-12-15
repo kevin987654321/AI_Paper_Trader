@@ -34,8 +34,8 @@
         }
     },
     "2317.TW": {
-        "price": 205.0,
-        "rsi": 38.23510872384735,
+        "price": 205.5,
+        "rsi": 38.49666066743163,
         "universes": {
             "DYN_1": {
                 "shares": 0,
@@ -68,8 +68,8 @@
         }
     },
     "2454.TW": {
-        "price": 3350.0,
-        "rsi": 40.904912522315,
+        "price": 3355.0,
+        "rsi": 40.992138623586825,
         "universes": {
             "DYN_1": {
                 "shares": 0,
@@ -102,8 +102,8 @@
         }
     },
     "2308.TW": {
-        "price": 912.0,
-        "rsi": 33.63436585537693,
+        "price": 916.0,
+        "rsi": 33.83098381583261,
         "universes": {
             "DYN_1": {
                 "shares": 0,
@@ -136,33 +136,33 @@
         }
     },
     "2382.TW": {
-        "price": 261.0,
-        "rsi": 39.65218479538282,
+        "price": 262.0,
+        "rsi": 40.156775752505254,
         "universes": {
             "DYN_1": {
                 "shares": 66,
-                "value": 17226.0,
+                "value": 17292.0,
                 "stop_price": 247.9108305081396,
                 "est_buy_shares": 49,
                 "action": "🤝 抱牢波段"
             },
             "DYN_2": {
                 "shares": 68,
-                "value": 17748.0,
+                "value": 17816.0,
                 "stop_price": 257.9405536720931,
                 "est_buy_shares": 65,
                 "action": "🤝 抱牢波段"
             },
             "STA_1": {
                 "shares": 66,
-                "value": 17226.0,
+                "value": 17292.0,
                 "stop_price": 247.9108305081396,
                 "est_buy_shares": 49,
                 "action": "🤝 抱牢波段"
             },
             "STA_2": {
                 "shares": 68,
-                "value": 17748.0,
+                "value": 17816.0,
                 "stop_price": 257.9405536720931,
                 "est_buy_shares": 65,
                 "action": "🤝 抱牢波段"
@@ -170,8 +170,8 @@
         }
     },
     "2881.TW": {
-        "price": 119.0,
-        "rsi": 29.842498906687595,
+        "price": 118.0,
+        "rsi": 29.18769651270398,
         "universes": {
             "DYN_1": {
                 "shares": 0,
@@ -204,8 +204,8 @@
         }
     },
     "2886.TW": {
-        "price": 46.95000076293945,
-        "rsi": 40.71133981936961,
+        "price": 47.349998474121094,
+        "rsi": 42.23378224428087,
         "universes": {
             "DYN_1": {
                 "shares": 0,
@@ -238,35 +238,35 @@
         }
     },
     "2891.TW": {
-        "price": 56.0,
-        "rsi": 26.218292354821884,
+        "price": 55.79999923706055,
+        "rsi": 25.984096637771316,
         "universes": {
             "DYN_1": {
                 "shares": 0,
                 "value": 0.0,
                 "stop_price": 0.0,
-                "est_buy_shares": 184,
+                "est_buy_shares": 183,
                 "action": "觀望"
             },
             "DYN_2": {
                 "shares": 0,
                 "value": 0.0,
                 "stop_price": 0.0,
-                "est_buy_shares": 244,
+                "est_buy_shares": 243,
                 "action": "觀望"
             },
             "STA_1": {
                 "shares": 0,
                 "value": 0.0,
                 "stop_price": 0.0,
-                "est_buy_shares": 184,
+                "est_buy_shares": 183,
                 "action": "觀望"
             },
             "STA_2": {
                 "shares": 0,
                 "value": 0.0,
                 "stop_price": 0.0,
-                "est_buy_shares": 244,
+                "est_buy_shares": 243,
                 "action": "觀望"
             }
         }
